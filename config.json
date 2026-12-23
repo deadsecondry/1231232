@@ -1,0 +1,17 @@
+{
+  "targets": [
+    {
+      "id": "target-1",
+      "guildId": "1320359844305309736",
+      "channelId": "1320359844305309739",
+      "message": "апаааа",
+      "useButton": false,
+      "buttonLabel": "Создать анкету",
+      "modalInputLabel": "Введите ваше сообщение",
+      "modalInputValue": "Набираем в клан, 18+, 2500+ часов, играем на классике..."
+    }
+  ],
+  "delayBetweenAccountsMs": 1200000,
+  "webPort": 3000
+}
+
